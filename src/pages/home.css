@@ -1,0 +1,45 @@
+home-container {
+  background: #020617; /* ดำอมฟ้าเหมือนภาพ */
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+/* ปุ่มพื้นฐาน */
+.btn {
+  position: absolute;
+  padding: 20px 55px;
+  font-size: 22px;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: 0.3s ease;
+}
+
+/* Somrak (เยื้องซ้ายบน) */
+.somrak {
+  background: linear-gradient(135deg, #00f5c4, #00c896);
+  top: 42%;
+  left: 38%;
+  box-shadow: 0 0 25px #00f5c4;
+}
+
+/* Sombat (เยื้องขวาล่าง) */
+.sombat {
+  background: linear-gradient(135deg, #65ff00, #3bbf00);
+  top: 55%;
+  left: 55%;
+  box-shadow: 0 0 25px #65ff00;
+}
+
+/* hover */
+.btn:hover {
+  transform: translateY(-6px) scale(1.05);
+}
